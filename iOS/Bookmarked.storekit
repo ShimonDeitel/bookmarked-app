@@ -1,0 +1,42 @@
+{
+  "identifier": "bookmarked",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_askToBuyEnabled": false
+  },
+  "subscriptionGroups": [
+    {
+      "id": "21500000",
+      "localizations": [],
+      "name": "Bookmarked - Reading Log Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "2.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "bookmarked_pro_monthly",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Yearly reading stats, genre breakdown, export CSV",
+              "displayName": "Bookmarked - Reading Log Pro",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "bookmarked_pro_monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Bookmarked - Reading Log Pro Monthly",
+          "subscriptionGroupID": "21500000",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
